@@ -1,4 +1,4 @@
-FROM docker.io/trustgraph/duckdb-action-service:0.11.2
+FROM docker.io/trustgraph/duckdb-action-service:0.11.3
 
 COPY db/duckdb.data /data/duckdb.data
 
